@@ -20,6 +20,10 @@ LANGUAGE
 "English"  
 "english" 
 "emreborn/lang/english/setup.tra"
+LANGUAGE 
+"Chinese"  
+"schinese" 
+"emreborn/lang/schinese/setup.tra"
 
 /////////////////////////////////////////////////////////////////////////////////////////////////////
 BEGIN @2 DESIGNATED 10
